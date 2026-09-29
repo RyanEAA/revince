@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "1b7eab0e-5bed-ea8a-dfea-881e7cbcb279",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "resources",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

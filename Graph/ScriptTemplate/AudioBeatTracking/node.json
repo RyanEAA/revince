@@ -1,0 +1,67 @@
+{
+	"name": "Beats Detection",
+	"id": "8da4eb36-f2b9-a6bd-33c2-5035021596ad",
+	"description": "Detect the rhythm pattern of a piece of music and output the beat in real time. All types of rhythm pattern will be quantified to 3/4 time or 4/4 time. The output value 1 represents the onset beat, which is usually the first beat of each measure. For example, music in 4/4 time will return 1, 2, 3, 4 in sequence, and music in 3/4 time will return 1, 2, 3 in sequence.",
+	"inputs": [
+		{
+			"name": "Audio",
+			"type": "Audio Stream",
+			"displayType": "Audio Stream",
+			"description": "The audio stream you want to detect the beats",
+			"nameKey": "graph_beats_detection_input_audio",
+			"descriptionKey": "graph_beats_detection_input_audio_description",
+			"displayTypeKey": "graph_type_audiostream"
+		},
+		{
+			"name": "Enabled",
+			"type": "Bool",
+			"default_value": true,
+			"description": "Enable this node or not",
+			"displayType": "Boolean",
+			"nameKey": "graph_beats_detection_input_enabled",
+			"descriptionKey": "graph_beats_detection_input_enabled_description",
+			"displayTypeKey": "graph_type_boolean"
+		}
+	],
+	"outputs": [
+		{
+			"name": "Audio",
+			"type": "Audio Stream",
+			"displayType": "Audio Stream",
+			"description": "The connected audio stream. Connect it to a speaker to play or connect it to a Detection Output to play with no sound.",
+			"nameKey": "graph_beats_detection_output_audio",
+			"descriptionKey": "graph_beats_detection_output_audio_description",
+			"displayTypeKey": "graph_type_audiostream"
+		},
+		{
+			"name": "Beat Value",
+			"type": "Double",
+			"description": "The beats detection result. Return the beats value in 1, 2, 3, 4 sequence or 1, 2, 3 sequence.",
+			"displayType": "Number",
+			"nameKey": "graph_beats_detection_output_beatvalue",
+			"descriptionKey": "graph_beats_detection_output_beatvalue_description",
+			"displayTypeKey": "graph_type_number"
+		}
+	],
+	"category": "Audio",
+	"productTypes": [
+		"EHO",
+		"EHD",
+		"EHI"
+	],
+	"nodeEvent": [
+		"onUpdate"
+	],
+	"js": "CGBeatTracking.js",
+	"version": "1.0.0",
+	"builtinClass": "AudioExtractorNode",
+	"audioNodeName": "beat_tracking",
+	"SDKVersion": "10.5.0",
+	"graphAlgorithms": [
+		"beatsDetect"
+	],
+	"onlineWebsite": "graph_beats_detection_website",
+	"nameKey": "graph_beats_detection_name",
+	"categoryKey": "graph_category_audio",
+	"descriptionKey": "graph_beats_detection_description"
+}

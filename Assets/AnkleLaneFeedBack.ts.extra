@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "c0d973ec-89e7-62e2-5993-7733b1168ae8",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "AnkleLaneFeedBack",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

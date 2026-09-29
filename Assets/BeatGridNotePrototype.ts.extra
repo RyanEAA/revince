@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "6595aef8-4c6d-c666-b65f-d870c7742b05",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "BeatGridNotePrototype",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]
